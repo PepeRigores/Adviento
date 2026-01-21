@@ -1,0 +1,84 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+}
+
+.zonas-container{
+    background-color: #000;
+    max-width: 945px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 15px 15px;
+    justify-content: center;
+}
+
+.zona1-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+.zona2-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+.zona3-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+.zona4-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+
+.cajas{
+    background-color: #fff;
+    color: #000;
+    border-radius: 8px;
+    text-align: center;
+    align-self: center;
+}
+
+.head {
+  fill: #cd803d;
+}
+
+.eye {
+  fill: white;
+}
+
+.mouth {
+  fill: none;
+  stroke: white;
+  stroke-width: 2px;
+}
+
+.limb {
+  stroke: #cd803d;
+  stroke-width: 35px;
+  stroke-linecap: round;
+}
+
+#cajaVacia{
+    background-color: #000;
+}

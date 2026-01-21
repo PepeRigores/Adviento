@@ -1,0 +1,132 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #000;
+    color: #fff;
+}
+
+h1{
+    font-family: "Fredoka", sans-serif;
+    font-size: 3em;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.zonas-container{
+    background-color: #000;
+    max-width: 945px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 15px 15px;
+    justify-content: center;
+}
+
+.zona1-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+.zona2-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+.zona3-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+.zona4-container{
+    display: grid;
+    gap: 15px 15px;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 450px;
+    height: 450px;
+}
+
+
+.cajas{
+    background-color:beige;
+    color: #000;
+    border-radius: 8px;
+    text-align: center;
+    align-self: center;
+    /* padding-top: 5%; */
+    min-height: 140px;
+    max-height: 280px;
+}
+
+#caja0{
+    grid-column: 1 / 4;
+    background-color: #000;
+    color: #fff;
+    padding-top: 1%;
+}
+
+#caja2{
+    grid-row: 2 / 4;
+    grid-column: 2 / 3;
+}
+
+#caja6{
+    grid-row: 1 / 3;
+}
+
+#caja9{
+    grid-row: 1 / 3;
+    grid-column: 3 / 4;
+}
+
+#caja22{
+    grid-column: 2 / 4;
+}
+
+#caja14{
+    grid-row: 1 / 3;
+    grid-column: 3 / 4;
+}
+
+#caja16{
+    grid-column: 2 / 4;
+}
+
+#caja20{
+    grid-column: 3 / 4;
+    grid-row: 1 / 3;
+}
+
+.head {
+  fill: #cd803d;
+}
+
+.eye {
+  fill: white;
+}
+
+.mouth {
+  fill: none;
+  stroke: white;
+  stroke-width: 2px;
+}
+
+.limb {
+  stroke: #cd803d;
+  stroke-width: 35px;
+  stroke-linecap: round;
+}
+
+#cajaVacia{
+    background-color: #000;
+}
